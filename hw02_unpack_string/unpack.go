@@ -10,3 +10,7 @@ func Unpack(_ string) (string, error) {
 	// Place your code here.
 	return "", nil
 }
+
+func yo() {
+
+}
